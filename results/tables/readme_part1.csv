@@ -1,0 +1,4 @@
+comparison,conversion_treated_pct,conversion_control_pct,conversion_lift_pp,holm_p_conversion,spend_lift_per_customer,spend_interval_level_pct,spend_lo,spend_hi,holm_p_spend
+Mens E-Mail vs No E-Mail,1.25,0.57,0.68,4.4e-13,0.77,98.33,0.44,1.13,3.5e-07
+Womens E-Mail vs No E-Mail,0.88,0.57,0.31,3.1e-04,0.42,97.5,0.14,0.72,2.3e-03
+Mens E-Mail vs Womens E-Mail,1.25,0.88,0.37,3.1e-04,0.35,95.0,0.03,0.66,3.0e-02

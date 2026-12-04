@@ -1,0 +1,5 @@
+level,level_name,true_effect_per_10k,user_level_bias_per_10k,cluster_bias_per_10k,switchback_bias_per_10k,user_level_coverage_pct,cluster_coverage_pct,switchback_coverage_pct
+1,band 1,0.44,2.66,0.0,0.0,0.0,99.15,99.22
+3,band 3,2.39,2.11,0.0,0.0,0.0,99.12,99.12
+5,band 5,4.34,0.55,0.0,0.0,0.02,97.28,96.9
+6,loose,4.9,0.0,0.0,0.0,96.99,96.89,96.84

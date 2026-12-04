@@ -1,0 +1,3 @@
+comparison,diff,per_10000_point,total_point,total_lo,total_hi
+Mens E-Mail vs No E-Mail,0.77,7698,49269,27869,72101
+Mens E-Mail vs Womens E-Mail,0.35,3454,22107,2101,42245

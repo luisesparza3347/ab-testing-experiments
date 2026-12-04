@@ -1,0 +1,7 @@
+level,level_name,cluster,switchback
+1,band 1,0.3205,1.0
+2,band 2,0.9969,1.0
+3,band 3,1.0,1.0
+4,band 4,1.0,1.0
+5,band 5,1.0,1.0
+6,loose,1.0,1.0
